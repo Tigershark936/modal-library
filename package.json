@@ -1,12 +1,25 @@
 {
   "name": "@adhrnet/modal",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Une modal React réutilisable développée par ADHRNET",
   "type": "module",
   "main": "dist/index.js",
   "files": ["dist"],
-  "keywords": ["react", "modal", "dialog", "ui"],
+  "keywords": ["react", "modal", "dialog", "ui", "component", "frontend"],
   "license": "MIT",
+  "author": "Tigershark936 <github.com/Tigershark936>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tigershark936/modal-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Tigershark936/modal-library/issues"
+  },
+  "homepage": "https://github.com/Tigershark936/modal-library#readme",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
   "publishConfig": {
     "access": "public"
   }
