@@ -33,9 +33,9 @@
     "access": "public"
   },
   "scripts": {
-    "clean": "shx rm -rf dist",
-    "build": "npm run clean && tsup src/index.js --format esm,cjs --out-dir dist --target=es2018 --clean --sourcemap --dts=false --jsx=automatic && shx cp src/*.css dist/ || true",
-    "prepare": "npm run build"
+  "clean": "shx rm -rf dist",
+  "build": "npm run clean && tsup src/index.js --format esm,cjs --out-dir dist --target=es2018 --clean --sourcemap && shx cp src/*.css dist/",
+  "prepare": "npm run build"
   },
   "devDependencies": {
     "shx": "^0.4.0",
