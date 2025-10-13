@@ -1,3 +1,9 @@
+<p align="right">
+  <b>Langues :</b>
+  <a href="./README.md">🇬🇧 English</a> |
+  <a href="./README.fr.md">🇫🇷 Français</a>
+</p>
+
 # @adhrnet/modal
 
 Une modal React réutilisable développée par **ADHRNET**.
@@ -16,6 +22,8 @@ Une modal React réutilisable développée par **ADHRNET**.
 5. [🎨 Classes CSS par défaut](#-classes-css-par-défaut)  
 6. [💭 Exemple de style minimal](#-exemple-de-style-minimal)  
 7. [🌐 Développement local](#-développement-local)
+8. [🔒 Licence](#-licence)  
+9. [👤 Auteur](#-auteur)
 
 ---
 
@@ -30,6 +38,8 @@ ou avec Yarn :
 ```bash
 yarn add @adhrnet/modal
 ```
+
+---
 
 ## 🧩 Utilisation simple
 
@@ -88,6 +98,7 @@ export default function App() {
 | **Entrée** | Valide la modal (`onOk`, si défini) |
 
 ---
+
 ## 🎨 Classes CSS par défaut
 
 | Élément             | Classe            |
@@ -103,6 +114,7 @@ export default function App() {
 ---
 
 ## 💭 Exemple de style minimal
+
 ```css
 .modal-backdrop {
   position: fixed;
@@ -174,6 +186,7 @@ git clone https://github.com/Tigershark936/modal-library.git
 cd modal-library
 npm install
 ```
+
 Puis modifie le code dans src/  
 et publie une nouvelle version avec :
 
@@ -183,3 +196,13 @@ npm publish --access public
 ```
 
 ---
+
+## 🔒 Licence
+Ce projet est distribué sous la licence **MIT** — consultez le fichier [LICENSE](./LICENSE) pour plus de détails.
+
+---
+
+## 👤 Auteur
+**Alain**  
+Mon GitHub: [ ⚡Retrouvez-moi sur GitHub ⚡](https://github.com/Tigershark936)
+
