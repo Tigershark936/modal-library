@@ -3,9 +3,23 @@
   "version": "1.1.9",
   "description": "Une modal React réutilisable développée par ADHRNET",
   "type": "module",
-  "main": "dist/index.js",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./dist/modal.css": "./dist/modal.css"
+  },
+  "sideEffects": [
+    "dist/modal.css"
+  ],
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "README.fr.md",
+    "LICENSE"
   ],
   "keywords": [
     "react",
@@ -26,8 +40,8 @@
   },
   "homepage": "https://github.com/Tigershark936/modal-library#readme",
   "peerDependencies": {
-    "react": ">=18",
-    "react-dom": ">=18"
+    "react": ">=17",
+    "react-dom": ">=17"
   },
   "publishConfig": {
     "access": "public"
