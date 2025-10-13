@@ -1,11 +1,20 @@
 {
   "name": "@adhrnet/modal",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Une modal React réutilisable développée par ADHRNET",
   "type": "module",
   "main": "dist/index.js",
-  "files": ["dist"],
-  "keywords": ["react", "modal", "dialog", "ui", "component", "frontend"],
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "react",
+    "modal",
+    "dialog",
+    "ui",
+    "component",
+    "frontend"
+  ],
   "license": "MIT",
   "author": "Tigershark936 <github.com/Tigershark936>",
   "repository": {
