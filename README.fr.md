@@ -1,0 +1,185 @@
+# @adhrnet/modal
+
+Une modal React réutilisable développée par **ADHRNET**.
+
+[![npm version](https://img.shields.io/npm/v/@adhrnet/modal.svg)](https://www.npmjs.com/package/@adhrnet/modal)
+[![npm downloads](https://img.shields.io/npm/dt/@adhrnet/modal.svg)](https://www.npmjs.com/package/@adhrnet/modal)
+
+---
+
+## 📑 Table des matières
+
+1. [🚀 Installation](#-installation)  
+2. [🧩 Utilisation simple](#-utilisation-simple)  
+3. [⚙️ Interface du composant](#️-interface-du-composant)  
+4. [⌨️ Gestion clavier](#-gestion-clavier)  
+5. [🎨 Classes CSS par défaut](#-classes-css-par-défaut)  
+6. [💭 Exemple de style minimal](#-exemple-de-style-minimal)  
+7. [🌐 Développement local](#-développement-local)
+
+---
+
+## 🚀 Installation
+
+Installe la librairie depuis npm :
+```bash
+npm install @adhrnet/modal
+```
+
+ou avec Yarn :
+```bash
+yarn add @adhrnet/modal
+```
+
+## 🧩 Utilisation simple
+
+```jsx
+import { useState } from "react";
+import { Modal } from "@adhrnet/modal";
+
+export default function App() {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <>
+      <button onClick={() => setIsOpen(true)}>Ouvrir la modal</button>
+
+      <Modal
+        isOpen={isOpen}
+        onClose={() => setIsOpen(false)}
+        title="Modal générique"
+        message="👋 Hello depuis la modal ! 👋"
+        okLabel="Fermer"
+        onOk={() => setIsOpen(false)}
+      />
+    </>
+  );
+}
+```
+
+---
+
+## ⚙️ Interface du composant 
+
+| Prop                   | Type     | Description                                    | Défaut      |
+| ---------------------- | -------- | ---------------------------------------------- | ----------- |
+| `isOpen`               | boolean  | Affiche ou masque la modal                     | `false`     |
+| `onClose`              | function | Fonction appelée à la fermeture                | -           |
+| `onOk`                 | function | Fonction appelée à la validation (bouton OK)   | -           |
+| `title`                | string   | Titre affiché en haut de la modal              | `"Modal"`   |
+| `message`              | string   | Message simple sous le titre                   | `""`        |
+| `children`             | node     | Contenu personnalisé dans le corps de la modal | `undefined` |
+| `showCloseButton`      | boolean  | Affiche ou masque le bouton ✕                  | `true`      |
+| `okLabel`              | string   | Texte du bouton principal                      | `"OK"`      |
+| `closeOnBackdropClick` | boolean  | Ferme la modal au clic sur le fond noir        | `true`      |
+| `className`            | string   | Classe CSS supplémentaire appliquée à `.modal` | `""`        |
+| `style`                | object   | Styles inline sur `.modal`                     | `{}`        |
+| `closeButtonStyle`     | object   | Styles inline sur le bouton ✕                  | `{}`        |
+| `actionsClassName`     | string   | Classe CSS pour `.modal-actions`               | `""`        |
+| `actionsStyle`         | object   | Styles inline sur `.modal-actions`             | `{}`        |
+
+---
+
+## ⌨️ Gestion clavier
+
+| Touche     | Action                              |
+| ---------- | ----------------------------------- |
+| **Échap**  | Ferme la modal (`onClose`)          |
+| **Entrée** | Valide la modal (`onOk`, si défini) |
+
+---
+## 🎨 Classes CSS par défaut
+
+| Élément             | Classe            |
+| ------------------- | ----------------- |
+| Fond noir           | `.modal-backdrop` |
+| Conteneur principal | `.modal`          |
+| En-tête             | `.modal-header`   |
+| Titre               | `.modal-title`    |
+| Bouton fermer       | `.modal-close`    |
+| Corps / contenu     | `.modal-body`     |
+| Actions (bouton OK) | `.modal-actions`  |
+
+---
+
+## 💭 Exemple de style minimal
+```css
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  z-index: 1000;
+}
+
+.modal {
+  width: 550px;
+  max-width: 100%;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.20);
+  animation: modalIn .18s ease-out;
+}
+
+.modal-header {
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-secondary);
+}
+
+.modal-title {
+  font-size: 18px;
+  color: var(--color-secondary);
+  letter-spacing: .5px;
+}
+
+.modal-close {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  color: #dc143c;
+  padding: 4px 8px;
+  border-radius: 8px;
+}
+.modal-close:hover { background: #f2f2f2; }
+
+.modal-body {
+  padding: 18px;
+  color: #333;
+  font-size: 14px;
+}
+
+.modal-actions {
+  padding: 0 18px 18px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+```
+
+---
+
+## 🌐 Développement local
+
+```bash
+git clone https://github.com/Tigershark936/modal-library.git
+cd modal-library
+npm install
+```
+Puis modifie le code dans src/  
+et publie une nouvelle version avec :
+
+```bash
+npm version patch
+npm publish --access public
+```
+
+---
