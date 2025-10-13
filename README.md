@@ -125,15 +125,17 @@ export default function App() {
   justify-content: center;
   padding: 24px;
   z-index: 1000;
+  animation: fadeIn 0.2s ease-out;
 }
 
 .modal {
   width: 550px;
   max-width: 100%;
   background: #fff;
-  border: 1px solid var(--color-border);
-  border-radius: 20px;
+  border: 1px solid #dcdcdc;
+  border-radius: 16px;
   box-shadow: 0 18px 40px rgba(0,0,0,.20);
+  overflow: hidden;
   animation: modalIn .18s ease-out;
 }
 
@@ -142,13 +144,15 @@ export default function App() {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid var(--color-secondary);
+  border-bottom: 1px solid #c0c0c0;
+  background-color: #f8f8f8;
 }
 
 .modal-title {
   font-size: 18px;
-  color: var(--color-secondary);
-  letter-spacing: .5px;
+  color: #001f3f; /* Navy */
+  font-weight: 600;
+  margin: 0;
 }
 
 .modal-close {
@@ -157,9 +161,10 @@ export default function App() {
   font-size: 20px;
   line-height: 1;
   cursor: pointer;
-  color: #dc143c;
+  color: #DC143C; /* Crimson */
   padding: 4px 8px;
   border-radius: 8px;
+  transition: background 0.2s ease;
 }
 .modal-close:hover { background: #f2f2f2; }
 
@@ -167,6 +172,7 @@ export default function App() {
   padding: 18px;
   color: #333;
   font-size: 14px;
+  line-height: 1.5;
 }
 
 .modal-actions {
@@ -174,6 +180,41 @@ export default function App() {
   display: flex;
   justify-content: flex-end;
   gap: 12px;
+}
+
+.btn-primary {
+  background-color: #001f3f; /* Navy */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.btn-primary:hover {
+  background-color: #003366; /* Lighter navy on hover */
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalIn {
+  from {
+    transform: translateY(-10px);
+    opacity: 0.8;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }
 ```
 
