@@ -16,14 +16,15 @@ Une modal React réutilisable développée par **ADHRNET**.
 ## 📑 Table des matières
 
 1. [🚀 Installation](#-installation)  
-2. [🧩 Utilisation simple](#-utilisation-simple)  
-3. [⚙️ Interface du composant](#️-interface-du-composant)  
-4. [⌨️ Gestion clavier](#-gestion-clavier)  
-5. [🎨 Classes CSS par défaut](#-classes-css-par-défaut)  
-6. [💭 Exemple de style minimal](#-exemple-de-style-minimal)  
-7. [🌐 Développement local](#-développement-local)
-8. [🔒 Licence](#-licence)  
-9. [👤 Auteur](#-auteur)
+2. [🧩 Utilisation simple](#-utilisation-simple)
+3. [🖌️ Importer Styles](#-importer-styles)
+4. [⚙️ Interface du composant](#️-interface-du-composant)  
+5. [⌨️ Gestion clavier](#-gestion-clavier)  
+6. [🎨 Classes CSS par défaut](#-classes-css-par-défaut)  
+7. [💭 Exemple de style minimal](#-exemple-de-style-minimal)  
+8. [🌐 Développement local](#-développement-local)
+9. [🔒 Licence](#-licence)  
+10. [👤 Auteur](#-auteur)
 
 ---
 
@@ -66,6 +67,18 @@ export default function App() {
   );
 }
 ```
+
+---
+
+## 🖌️ Importer Styles
+
+Pour appliquer le thème Navy par défaut, importez le CSS fourni avec le package :
+
+```js
+import "@adhrnet/modal/dist/modal.css";
+```
+
+Si vous préférez un design personnalisé, remplacez simplement les classes CSS.
 
 ---
 
@@ -244,6 +257,8 @@ Ce projet est distribué sous la licence **MIT** — consultez le fichier [LICEN
 ---
 
 ## 👤 Auteur
+
+Développé par  
 **Alain**  
 Mon GitHub: [ ⚡Retrouvez-moi sur GitHub ⚡](https://github.com/Tigershark936)
 

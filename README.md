@@ -17,13 +17,14 @@ A reusable and accessible React modal component built by **ADHRNET**.
 
 1. [📦 Installation](#-installation)  
 2. [🧩 Usage Example](#-usage-example)  
-3. [⚙️ Component Interface](#️-component-interface)  
-4. [⌨️ Keyboard Support](#-keyboard-support)  
-5. [🎨 Default CSS Classes](#-default-css-classes)  
-6. [💭 Minimal Style Example](#-minimal-style-example)  
-7. [🌐 Local Development](#-local-development)
-8. [🔒 License](#-license)  
-9. [👤 Author](#-author)
+3. [🖌️ Import Styles](#-import-styles)
+4. [⚙️ Component Interface](#️-component-interface)  
+5. [⌨️ Keyboard Support](#-keyboard-support)  
+6. [🎨 Default CSS Classes](#-default-css-classes)  
+7. [💭 Minimal Style Example](#-minimal-style-example)  
+8. [🌐 Local Development](#-local-development)
+9. [🔒 License](#-license)  
+10. [👤 Author](#-author)
 
 ---
 
@@ -66,6 +67,18 @@ export default function App() {
   );
 }
 ```
+
+---
+
+## 🖌️ Import Styles
+
+To apply the default Navy theme, import the CSS provided with the package:
+
+```js
+import "@adhrnet/modal/dist/modal.css";
+```
+
+If you prefer your own design, simply override the CSS classes.
 
 ---
 
@@ -244,5 +257,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 ---
 
 ## 👤 Author
+
+Developed by  
 **Alain**  
 Mon GitHub: [ ⚡Find me on GitHub ⚡](https://github.com/Tigershark936)
